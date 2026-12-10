@@ -2,6 +2,7 @@ import { Manrope } from "next/font/google";
 import Navbar from "@/components/common/navbar";
 import "./globals.css";
 import Footer from "@/components/common/footer";
+import BluginWidget from "@/components/home/BluginWidget";
 
 const manrope = Manrope({
   subsets: ["latin"],
@@ -23,6 +24,7 @@ export default function RootLayout({ children }) {
       <body className="min-h-full flex flex-col">
         <Navbar />
         {children}
+        <BluginWidget />
         <Footer/>
       </body>
     </html>
