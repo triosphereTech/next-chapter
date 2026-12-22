@@ -10,6 +10,7 @@ import WhyChooseUs from '@/components/home/whychooseus'
 import React from 'react'
 import { BluginFaq } from "@blugin/next"; // or "@blugin/react"
 import { BluginLatestPosts } from "@blugin/embed/next";
+import BluginWidget2 from '@/components/home/BluginWidget2'
 
 const page = () => {
   return (
@@ -21,10 +22,11 @@ const page = () => {
     <StripeSection/>
     <WhyChooseUs/>
     <Testimonial/>
-    <BluginLatestPosts limit={3} title="From our blog" viewAllLabel="View all posts" />
     <Cta/>
+    <BluginWidget2 />
     {/* <FAQ/> */}
     <BluginFaq slug="home-page" />
+    <BluginLatestPosts limit={3} title="From our blog" viewAllLabel="View all posts" />
     </div>
     </>
   )

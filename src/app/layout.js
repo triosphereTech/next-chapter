@@ -3,6 +3,7 @@ import Navbar from "@/components/common/navbar";
 import "./globals.css";
 import Footer from "@/components/common/footer";
 import BluginWidget from "@/components/home/BluginWidget";
+import Script from "next/script";
 
 const manrope = Manrope({
   subsets: ["latin"],
@@ -26,6 +27,7 @@ export default function RootLayout({ children }) {
         {children}
         <BluginWidget />
         <Footer/>
+        <Script src="https://rvkjzn7c-5001.inc1.devtunnels.ms/widget/blugin-analytics.js" data-site="bla_au_6WhpoGJhD" strategy="afterInteractive" />
       </body>
     </html>
   );
