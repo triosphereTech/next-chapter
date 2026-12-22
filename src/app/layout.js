@@ -27,7 +27,7 @@ export default function RootLayout({ children }) {
         {children}
         <BluginWidget />
         <Footer/>
-        <Script src="https://rvkjzn7c-5001.inc1.devtunnels.ms/widget/blugin-analytics.js" data-site="bla_au_6WhpoGJhD" strategy="afterInteractive" />
+        <Script src="https://rvkjzn7c-5001.inc1.devtunnels.ms/widget/blugin-analytics.js" data-site="bla_yzoxtO97b8ek" strategy="afterInteractive" />
       </body>
     </html>
   );
